@@ -1,0 +1,6 @@
+[Unit]
+Description=Pick random Wallpaper Engine wallpaper
+
+[Service]
+Type=oneshot
+ExecStart=/route/to/random-wallpaper.sh

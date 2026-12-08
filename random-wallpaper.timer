@@ -1,0 +1,10 @@
+[Unit]
+Description=Change wallpaper every 30 minutes
+
+[Timer]
+OnStartupSec=2min
+OnUnitActiveSec=30min
+Unit=random-wallpaper.service
+
+[Install]
+WantedBy=timers.target
